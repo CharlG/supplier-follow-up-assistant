@@ -123,7 +123,7 @@ Streamlit will start the application locally.
 
 ## 📸 Application Preview
 
-Screenshot coming soon.
+![Supplier Follow-Up Assistant](screenshots/application.png)
 
 ---
 
